@@ -1,0 +1,6 @@
+{
+  "package_name": "example",
+  "repository": "tests/repo.json",
+  "repo_mode": "test",
+  "output_image": "graph.png"
+}
